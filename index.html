@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>川上 諄 | Portfolio — 育てて、届ける。</title>
+    <meta
+      name="description"
+      content="Webデザイナー 川上諄のポートフォリオサイト。種をまき、手をかけて育て、お客さまへデザインを届ける。"
+    />
+    <meta name="theme-color" content="#27231f" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="川上 諄 | Portfolio — 育てて、届ける。"
+    />
+    <meta
+      property="og:description"
+      content="Webデザイナー 川上諄のポートフォリオサイト。種をまき、手をかけて育て、お客さまへデザインを届ける。"
+    />
+    <meta property="og:image" content="images/work-portfolio-v2.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Noto+Serif+JP:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ===== Header ===== -->
+    <header class="header" id="header">
+      <div class="header__inner">
+        <a href="#top" class="header__logo"
+          ><span class="header__logo-main">Portfolio</span></a
+        >
+        <nav class="header__nav" id="nav" aria-label="メインメニュー">
+          <ul class="header__list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#workflow">Work Flow</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#strength">Strength</a></li>
+            <li><a href="#hobby">Hobby</a></li>
+            <li><a href="#vision">Vision</a></li>
+          </ul>
+          <a href="#contact" class="header__contact">Contact</a>
+        </nav>
+        <button
+          class="header__toggle"
+          id="navToggle"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="hero">
+        <div class="hero__inner">
+          <div class="hero__text">
+            <h1 class="hero__title" aria-label="育てて、届ける。">
+              <span aria-hidden="true" style="--i: 0">育</span
+              ><span aria-hidden="true" style="--i: 1">て</span
+              ><span aria-hidden="true" style="--i: 2">て</span
+              ><span aria-hidden="true" style="--i: 3">、</span
+              ><span aria-hidden="true" style="--i: 4">届</span
+              ><span aria-hidden="true" style="--i: 5">け</span
+              ><span aria-hidden="true" style="--i: 6">る</span
+              ><span aria-hidden="true" style="--i: 7">。</span>
+            </h1>
+            <p class="hero__lead">
+              種をまき、手をかけて育て、<br
+                class="sp-only"
+              />お客さまへデザインを届ける。
+            </p>
+            <p class="hero__name">川上 諄<span>Atsushi Kawakami</span></p>
+            <div class="hero__cta">
+              <a href="#works" class="hero__btn hero__btn--main"
+                >制作実績を見る</a
+              >
+              <a href="#about" class="hero__btn">私について</a>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="hero__plant">
+              <span class="hero__glow" aria-hidden="true"></span>
+              <img src="images/hero-vine.png" alt="" width="588" height="766" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 制作実績のサムネイルが流れる帯（js/main.js で生成） -->
+        <div class="hero__works">
+          <p class="hero__works-label">
+            <span>Selected Works</span>Website / Banner / Flyer / Business Card
+          </p>
+          <div
+            class="marquee"
+            id="heroMarquee"
+            aria-label="制作実績の一部"
+          ></div>
+        </div>
+
+        <a href="#greeting" class="hero__scroll">Scroll</a>
+      </section>
+
+      <!-- ===== Greeting ===== -->
+      <section class="greeting section" id="greeting">
+        <div class="container container--narrow">
+          <p class="sec-label">Greeting</p>
+          <h2 class="sec-title sec-title--center">はじめまして</h2>
+          <span class="greeting__rule" aria-hidden="true"></span>
+          <div class="greeting__text">
+            <p>
+              Webデザイナーの川上諄です。兵庫を拠点に、デザイン制作の分野で活動しております。
+            </p>
+            <p>
+              丁寧なヒアリングをとおして、クライアント様のビジョンや気持ちを形にし、<br
+                class="pc-only"
+              />よりよい制作のお手伝いができればと思っています。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Profile ===== -->
+      <section class="profile section section--beige" id="about">
+        <div class="container">
+          <p class="sec-label">Profile</p>
+          <h2 class="sec-title">プロフィール</h2>
+
+          <div class="profile__head fade">
+            <div class="profile__person">
+              <!-- 写真は後で差し替え：<img class="profile__photo" src="images/profile.jpg" alt="川上 諄の写真" width="600" height="600" /> -->
+              <span
+                class="profile__photo profile__photo--empty"
+                aria-hidden="true"
+              ></span>
+              <div>
+                <p class="profile__name">川上 諄</p>
+                <p class="profile__en">Atsushi Kawakami</p>
+                <p class="profile__birth">
+                  2000年9月11日生まれ<span class="pc-only">／</span
+                  ><br class="sp-only" />兵庫県在住
+                </p>
+              </div>
+            </div>
+            <div class="profile__catch">
+              <p class="profile__copy">
+                売り場で<em>「伝わる」</em>を学び、<br />Webで<em>「届ける」</em>デザイナーへ
+              </p>
+              <p class="profile__desc">
+                野菜作りの現場と、お客様と向き合う売り場。ふたつの現場で見てきた「人に届く」を、Webデザインで形にしていきます。
+              </p>
+            </div>
+          </div>
+
+          <ol class="career">
+            <li class="career__item fade">
+              <p class="career__meta">
+                <span class="career__num">01</span>高校卒業後
+              </p>
+              <h3 class="career__title">家業の農業に従事</h3>
+              <p class="career__text">
+                野菜の播種・育苗・定植から、収穫・出荷までを担当。畑から食卓に届くまでの全工程を、現場で経験しています。
+              </p>
+              <p class="career__learn">
+                作り手の想いと、ものが届くまでの流れを知る。
+              </p>
+            </li>
+            <li class="career__item fade">
+              <p class="career__meta">
+                <span class="career__num">02</span>2021年5月〜
+              </p>
+              <h3 class="career__title">スーパーマーケットに勤務</h3>
+              <p class="career__text">
+                ネットスーパー・食品・生活関連の部門を経験。現在は店舗のPOPデザインを担当しています。
+              </p>
+              <p class="career__learn">
+                目に留まり、手に取ってもらう工夫を学ぶ。
+              </p>
+            </li>
+            <li class="career__item career__item--now fade">
+              <p class="career__meta">
+                <span class="career__num">03</span>2026年10月
+              </p>
+              <h3 class="career__title">デザインスクール2校修了</h3>
+              <p class="career__text">
+                1校目でWebデザインの基本を習得。2校目ではその基本を土台に、AIを活用したデザイン制作と、さらなる知識の定着に取り組む。
+              </p>
+              <p class="career__learn">
+                感覚だけに頼らない、根拠のあるデザイン。
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== Work Flow ===== -->
+      <section class="workflow section" id="workflow">
+        <div class="container">
+          <p class="sec-label">Work Flow</p>
+          <h2 class="sec-title">制作の進め方</h2>
+          <p class="sec-lead">
+            野菜づくりも、デザインも、いきなり実はなりません。農業で身につけた段取りを、そのまま制作に生かしています。
+          </p>
+
+          <ol class="flow">
+            <li class="flow__item fade">
+              <p class="flow__farm"><span>01</span>種まき</p>
+              <h3 class="flow__title">調べる</h3>
+              <p class="flow__text">
+                土を知ってから種をまくように、誰に何を届けるのかを最初にリサーチする
+              </p>
+            </li>
+            <li class="flow__item fade">
+              <p class="flow__farm"><span>02</span>育苗</p>
+              <h3 class="flow__title">設計する</h3>
+              <p class="flow__text">
+                丈夫な苗が実りを決めるように、情報を整理して骨組みをしっかりつくる
+              </p>
+            </li>
+            <li class="flow__item fade">
+              <p class="flow__farm"><span>03</span>定植</p>
+              <h3 class="flow__title">形にする</h3>
+              <p class="flow__text">
+                最適な場所に苗を植えるように、配置・配色・文字を決めてデザインする
+              </p>
+            </li>
+            <li class="flow__item fade">
+              <p class="flow__farm"><span>04</span>収穫</p>
+              <h3 class="flow__title">見直す</h3>
+              <p class="flow__text">
+                実りを一つずつ確かめるように、目的に合っているかを確認し仕上げる
+              </p>
+            </li>
+            <li class="flow__item fade">
+              <p class="flow__farm"><span>05</span>出荷</p>
+              <h3 class="flow__title">届ける</h3>
+              <p class="flow__text">
+                食卓に届くまでを見届けるように、公開後の反応まで確認して次に活かす
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== Works ===== -->
+      <section class="works section section--beige" id="works">
+        <div class="container">
+          <p class="sec-label">Works</p>
+          <h2 class="sec-title">制作実績</h2>
+
+          <div
+            class="works__filter"
+            role="tablist"
+            aria-label="カテゴリで絞り込む"
+          >
+            <button
+              class="works__tab is-active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
+            >
+              All
+            </button>
+            <button
+              class="works__tab"
+              data-filter="website"
+              role="tab"
+              aria-selected="false"
+            >
+              Website
+            </button>
+            <button
+              class="works__tab"
+              data-filter="banner"
+              role="tab"
+              aria-selected="false"
+            >
+              Banner
+            </button>
+            <button
+              class="works__tab"
+              data-filter="flyer"
+              role="tab"
+              aria-selected="false"
+            >
+              Flyer
+            </button>
+            <button
+              class="works__tab"
+              data-filter="card"
+              role="tab"
+              aria-selected="false"
+            >
+              Business Card
+            </button>
+          </div>
+
+          <!-- カードは js/main.js の WORKS データから生成 -->
+          <ul class="works__grid" id="worksGrid"></ul>
+          <p class="works__note">
+            ※ カードをクリックすると、制作意図や学びをご覧いただけます。
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== Strength ===== -->
+      <section class="strength section" id="strength">
+        <div class="container">
+          <p class="sec-label">Strength</p>
+          <h2 class="sec-title">強み</h2>
+          <p class="sec-lead">
+            相手の意図を汲み取り、改善を重ねて、形にし続ける。
+          </p>
+
+          <ol class="strength__list">
+            <li class="strength__item fade">
+              <p class="strength__num">01</p>
+              <h3 class="strength__title">コミュニケーション力</h3>
+              <p class="strength__sub">相手の「伝えたい」をくみ取る力</p>
+              <p class="strength__text">
+                <span>実務への活かし方</span
+                >「誰に、何を伝えたいのか」を丁寧にヒアリングし、言葉にならない要望までデザインに落とし込みます。
+              </p>
+            </li>
+            <li class="strength__item fade">
+              <p class="strength__num">02</p>
+              <h3 class="strength__title">改善意識</h3>
+              <p class="strength__sub">フィードバックを次の一手に変える力</p>
+              <p class="strength__text">
+                <span>実務への活かし方</span
+                >指摘の背景まで考えて改善し、いただいた意見は次の制作に必ず活かします。
+              </p>
+            </li>
+            <li class="strength__item fade">
+              <p class="strength__num">03</p>
+              <h3 class="strength__title">継続力</h3>
+              <p class="strength__sub">学びを止めない粘り強さ</p>
+              <p class="strength__text">
+                <span>実務への活かし方</span
+                >日々のインプットを欠かさず、学んだことはすぐに制作で試して案件に活かせる力に変えます。
+              </p>
+            </li>
+          </ol>
+
+          <div class="habit fade">
+            <p class="habit__head">
+              <span>続けていること</span>強みを支える<br
+                class="pc-only"
+              />毎日の習慣
+            </p>
+            <dl class="habit__item">
+              <dt><span>習慣 01</span>1日1つ、デザインを言語化する。</dt>
+              <dd>Webサイトやバナーのデザインの工夫を言語化する。</dd>
+            </dl>
+            <dl class="habit__item">
+              <dt><span>習慣 02</span>制作物を振り返り、改善する。</dt>
+              <dd>制作物を振り返り、改善点を見つけてブラッシュアップする。</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Hobby ===== -->
+      <section class="hobby section section--beige" id="hobby">
+        <div class="container">
+          <p class="sec-label">Hobby</p>
+          <h2 class="sec-title">趣味</h2>
+
+          <div class="hobby__list">
+            <article class="hobby__item fade">
+              <div class="hobby__img">
+                <img
+                  src="images/hobby-tennis.jpg"
+                  alt="テニスラケットとボール"
+                  width="1000"
+                  height="707"
+                  loading="lazy"
+                />
+              </div>
+              <div class="hobby__body">
+                <h3 class="hobby__title"><span>01</span>テニス</h3>
+                <p class="hobby__freq">頻度<em>月に6回</em></p>
+                <p class="hobby__text">
+                  月に6回ほどコートに通い、テニスを続けています。試合では相手の動きや癖をよく観察し、どこに打てば効果的かを考えながらプレーしています。相手をよく見て最適な一手を選ぶ姿勢は、デザインで相手の意図を汲み取ることにも通じています。
+                </p>
+              </div>
+            </article>
+            <article class="hobby__item fade">
+              <div class="hobby__img">
+                <img
+                  src="images/hobby-plamo.webp"
+                  alt="制作したガンプラ"
+                  width="1568"
+                  height="1003"
+                  loading="lazy"
+                />
+              </div>
+              <div class="hobby__body">
+                <h3 class="hobby__title"><span>02</span>プラモデル制作</h3>
+                <p class="hobby__freq">頻度<em>月に3体</em></p>
+                <p class="hobby__text">
+                  月に3体ほど、ガンプラを中心にプラモデルを制作しています。パーツの合わせ目を消したり、色を塗り分けたりと、細かな部分まで手を抜かずに仕上げることを楽しんでいます。小さな違いが完成度を大きく左右するという感覚は、デザインの細部へのこだわりにもつながっています。
+                </p>
+              </div>
+            </article>
+            <article class="hobby__item fade">
+              <div class="hobby__img">
+                <img
+                  src="images/hobby-reading.webp"
+                  alt="机の上で開いた本"
+                  width="1439"
+                  height="1093"
+                  loading="lazy"
+                />
+              </div>
+              <div class="hobby__body">
+                <h3 class="hobby__title"><span>03</span>読書</h3>
+                <p class="hobby__freq">頻度<em>月に3冊</em></p>
+                <p class="hobby__text">
+                  月に3冊ほど、英語学習の本やビジネス書・デザインの本など、自分を高めるための読書を続けています。新しい知識を取り入れて考え方を少しずつ更新していくことが、デザインの引き出しを増やすことにもつながっています。
+                </p>
+              </div>
+            </article>
+            <article class="hobby__item fade">
+              <div class="hobby__img">
+                <img
+                  src="images/hobby-travel.webp"
+                  alt="山あいを流れる川の風景"
+                  width="1448"
+                  height="1086"
+                  loading="lazy"
+                />
+              </div>
+              <div class="hobby__body">
+                <h3 class="hobby__title"><span>04</span>旅行</h3>
+                <p class="hobby__freq">頻度<em>年に2回</em></p>
+                <p class="hobby__text">
+                  年に2回ほど、温泉地を中心に各地を巡る旅行をしています。山々や澄んだ川といった自然の景色、その土地ならではの街並みや食、宿のおもてなしに触れることで、気持ちをリフレッシュしています。旅先で出会う看板やパンフレットも、デザインのヒントとしてよく眺めています。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Career Vision ===== -->
+      <section class="vision section section--dark" id="vision">
+        <div class="container">
+          <p class="sec-label">Career Vision</p>
+          <h2 class="sec-title">目指すデザイナー像</h2>
+          <div class="vision__statement">
+            <p class="vision__copy">
+              相手の意図を理解し、<br /><em>期待を超える提案</em>を。
+            </p>
+            <p class="vision__text">
+              AIの進化で、「作る」こと自体は速くなりました。だからこそ、誰に何を届け、どんな成果につなげるのかを先に考えることを大切にしています。
+            </p>
+          </div>
+
+          <ol class="vision__steps">
+            <li class="vision__step fade">
+              <p class="vision__when"><span>Step 01</span>現在</p>
+              <h3 class="vision__title">芽を出す</h3>
+              <p class="vision__desc">
+                バナーやWebサイトの制作で、目的に沿ったデザインを確実に形にする。
+              </p>
+            </li>
+            <li class="vision__step fade">
+              <p class="vision__when"><span>Step 02</span>1〜2年後</p>
+              <h3 class="vision__title">根を張る</h3>
+              <p class="vision__desc">
+                数字を見ながらデザインを改善し、提案までできるようになる。
+              </p>
+            </li>
+            <li class="vision__step vision__step--goal fade">
+              <p class="vision__when"><span>Goal</span>5年後</p>
+              <h3 class="vision__title">実を届ける</h3>
+              <p class="vision__desc">
+                サイトの運営まで見渡し、デザインと施策の両面から売上に貢献できる人になる。
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="contact section section--dark" id="contact">
+        <div class="container contact__inner">
+          <div class="contact__body">
+            <p class="sec-label">Contact</p>
+            <h2 class="contact__title">
+              <span>最後までご覧いただき、</span
+              ><span>ありがとうございました。</span>
+            </h2>
+            <p class="contact__text">
+              課題や目的を丁寧に整理し、成果につながるデザイン制作を心がけています。<br
+                class="pc-only"
+              />これからも学び続け、価値あるデザインを追求してまいります。
+            </p>
+            <p class="contact__text">
+              ご縁がありましたらどうぞよろしく<span class="contact__nowrap"
+                >お願いいたします。</span
+              >
+            </p>
+            <p class="contact__name">川上 諄<span>Atsushi Kawakami</span></p>
+            <div class="contact__action">
+              <a class="contact__btn" href="mailto:akawakami519@gmail.com"
+                >メールで連絡する<span aria-hidden="true">→</span></a
+              >
+              <a class="contact__mail" href="mailto:akawakami519@gmail.com"
+                ><span>Mail</span>akawakami519@gmail.com</a
+              >
+            </div>
+          </div>
+          <span class="contact__glow" aria-hidden="true"></span>
+          <img
+            class="contact__sprout"
+            src="images/contact-sprout.png"
+            alt=""
+            width="560"
+            height="825"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__top-row">
+          <div class="footer__brand">
+            <a href="#top" class="footer__logo">Portfolio</a>
+          </div>
+          <nav class="footer__nav" aria-label="フッターナビゲーション">
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#workflow">Work Flow</a></li>
+              <li><a href="#works">Works</a></li>
+              <li><a href="#strength">Strength</a></li>
+              <li><a href="#hobby">Hobby</a></li>
+              <li><a href="#vision">Vision</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copy">
+            <small>&copy; 2026 Atsushi Kawakami</small>
+          </p>
+          <a href="#top" class="footer__top"
+            >Page Top<span aria-hidden="true">↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== Works Modal ===== -->
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal__overlay" data-close></div>
+      <div
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button class="modal__close" data-close aria-label="閉じる"></button>
+        <div class="modal__body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
