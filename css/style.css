@@ -757,12 +757,6 @@ em {
   outline: 1px solid var(--c-gold-deep);
   outline-offset: 6px;
 }
-/* 写真が届くまでの仮の丸 */
-.profile__photo--empty {
-  display: block;
-  flex-shrink: 0;
-  background: var(--c-cream);
-}
 .profile__name {
   font-size: 40px;
   font-weight: 400;
@@ -918,10 +912,11 @@ em {
    Work Flow
 ========================================================= */
 .flow {
+  --flow-gap: 40px;
   margin-top: 56px;
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
+  gap: var(--flow-gap);
   counter-reset: flow;
 }
 .flow__item {
@@ -931,10 +926,11 @@ em {
   border-top: 3px solid var(--c-green);
   background: var(--c-white);
 }
+/* 矢印：カードとカードの真ん中に置く */
 .flow__item:not(:last-child)::after {
   content: "";
   position: absolute;
-  right: -13px;
+  right: calc(var(--flow-gap) / -2 - 3px);
   top: 50%;
   width: 10px;
   height: 10px;
@@ -1022,10 +1018,12 @@ em {
 .works__grid {
   margin-top: 48px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 56px 32px;
 }
+/* 1段目：代表作品を大きく／2〜3段目：3枚ずつ／4段目：横長を2枚 */
 .works__card {
+  grid-column: span 2;
   transition:
     opacity 0.4s,
     transform 0.4s;
@@ -1111,6 +1109,119 @@ em {
   font-size: 13px;
   letter-spacing: 0.06em;
   color: var(--c-sub);
+}
+/* 代表作品：黒い箱に、左は大きな写真・右は紹介文 */
+.works__card--featured {
+  grid-column: 1 / -1;
+}
+.works__card--featured .works__btn {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  background: var(--c-dark);
+  color: var(--c-cream);
+}
+.works__card--featured .works__thumb {
+  aspect-ratio: 3 / 2;
+}
+.works__card--featured .works__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+.works__label {
+  align-self: flex-start;
+  margin-bottom: 20px;
+  padding: 5px 14px;
+  border: 1px solid var(--c-gold-deep);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--c-gold);
+}
+.works__card--featured .works__cat {
+  margin-top: 0;
+  color: var(--c-green-light);
+}
+.works__card--featured .works__title {
+  margin-top: 10px;
+  font-size: clamp(21px, 1.9vw, 28px);
+}
+.works__lead {
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 2;
+  word-break: auto-phrase;
+  color: rgba(250, 248, 241, 0.8);
+}
+.works__card--featured .works__tools {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top-color: rgba(250, 248, 241, 0.2);
+  color: rgba(250, 248, 241, 0.6);
+}
+.works__more {
+  align-self: flex-start;
+  margin-top: 28px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--c-gold-deep);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: var(--c-gold);
+}
+.works__more::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 12px;
+  transition: transform 0.3s var(--ease);
+}
+.works__btn:hover .works__more::after {
+  transform: translateX(4px);
+}
+/* 名刺・チラシ：写真を左、文字を右に並べる */
+@media (min-width: 769px) {
+  .works__card[data-cat="card"],
+  .works__card[data-cat="flyer"] {
+    grid-column: span 3;
+  }
+  .works__card[data-cat="card"] .works__btn,
+  .works__card[data-cat="flyer"] .works__btn {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+  .works__card[data-cat="card"] .works__cat,
+  .works__card[data-cat="flyer"] .works__cat {
+    margin-top: 0;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .works__grid {
+    gap: 44px 20px;
+  }
+  .works__card--featured .works__btn {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+  .works__card--featured .works__thumb {
+    aspect-ratio: auto;
+    min-height: 340px;
+  }
+  .works__card--featured .works__body {
+    padding: 28px;
+  }
+  .works__card[data-cat="card"] .works__btn,
+  .works__card[data-cat="flyer"] .works__btn {
+    gap: 16px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* 横に並べると写真のスマホが切れるので、写真を上・文章を下に */
+  .works__card--featured .works__btn {
+    grid-template-columns: 1fr;
+  }
+  .works__card--featured .works__thumb {
+    aspect-ratio: 16 / 10;
+  }
 }
 .works__note {
   margin-top: 56px;
@@ -1328,13 +1439,6 @@ em {
 .detail__link {
   margin-top: 40px;
   text-align: center;
-}
-.detail__pending {
-  display: inline-block;
-  padding: 12px 32px;
-  background: var(--c-beige);
-  color: var(--c-sub);
-  font-size: 14px;
 }
 
 /* =========================================================
@@ -1920,13 +2024,14 @@ em {
   }
   /* 5つの工程は1列のまま、カードの余白と文字を少し詰める */
   .flow {
-    gap: 14px;
+    --flow-gap: 26px;
   }
   .flow__item {
-    padding: 20px 16px 24px;
+    padding: 20px 14px 24px;
   }
   .flow__item:not(:last-child)::after {
-    right: -12px;
+    width: 8px;
+    height: 8px;
   }
   .flow__title {
     font-size: 19px;
@@ -1971,14 +2076,12 @@ em {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+    --flow-gap: 36px;
     padding-bottom: 16px;
   }
   .flow__item {
-    flex: 0 0 38%;
+    flex: 0 0 36%;
     scroll-snap-align: start;
-  }
-  .flow__item::after {
-    display: none;
   }
   /* 3列だと見出しが折れるので、経歴は縦のタイムライン・強みは1列に */
   .career {
@@ -2289,17 +2392,14 @@ em {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
-    gap: 16px;
+    --flow-gap: 36px;
     margin-inline: -20px;
     padding: 0 20px 16px;
     scroll-padding-inline: 20px;
   }
   .flow__item {
-    flex: 0 0 72%;
+    flex: 0 0 68%;
     scroll-snap-align: start;
-  }
-  .flow__item::after {
-    display: none;
   }
 
   .works__filter {
@@ -2321,6 +2421,36 @@ em {
   }
   .works__tools {
     display: none;
+  }
+  .works__card {
+    grid-column: auto;
+  }
+  .works__card--featured {
+    grid-column: 1 / -1;
+    margin-bottom: 12px;
+  }
+  .works__card--featured .works__btn {
+    grid-template-columns: 1fr;
+  }
+  .works__card--featured .works__body {
+    padding: 24px 20px 28px;
+  }
+  .works__label {
+    margin-bottom: 14px;
+    font-size: 11px;
+  }
+  .works__card--featured .works__title {
+    margin-top: 6px;
+    font-size: 19px;
+  }
+  .works__lead {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  .works__more {
+    margin-top: 18px;
+    font-size: 13px;
   }
 
   .modal__body {
@@ -2440,6 +2570,13 @@ em {
 
 /* 小さいスマホ（iPhone SE など 374px 以下）：見出しを少しだけ小さくして1行に収める */
 @media (max-width: 374px) {
+  .hero__btn {
+    gap: 6px;
+    letter-spacing: 0.02em;
+  }
+  .hero__btn--text {
+    margin-inline: 6px;
+  }
   .works__title {
     font-size: 13px;
     letter-spacing: 0;

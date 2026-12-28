@@ -14,6 +14,7 @@ const WORKS = [
       sp: "images/full/yunomori-sp.jpg",
     },
     fit: "cover",
+    featured: true, // 代表作品：一覧で大きく見せる
     target: "30〜60代の上質な旅行体験を求める夫婦。",
     purpose:
       "「灯りに導かれ、非日常へ」というコンセプトを視覚的に表現し、泊まってみたいと思っていただけるデザインを目指しました。",
@@ -79,12 +80,16 @@ const WORKS = [
     cat: "website",
     catLabel: "Website / 自主制作",
     title: "創作ツールのECサイト「DOCK\u00a077」",
-    img: "images/work-dock17.webp",
-    full: { pc: "images/full/dock77-pc.jpg", sp: "images/full/dock77-sp.jpg" },
+    img: "images/work-dock77.webp",
+    full: {
+      pc: "images/full/dock77-pc-v2.jpg",
+      sp: "images/full/dock77-sp-v2.jpg",
+    },
     fit: "cover",
-    target: "模型制作やイラストなど、ものづくりを趣味にする20〜40代の男女。",
+    target:
+      "模型製作が趣味で、作業するデスクまわりにもこだわりたい20〜40代の男女。",
     purpose:
-      "プロ仕様の道具を扱うセレクトショップとして、「この店で選べば間違いない」と感じてもらえる信頼感と、作業したくなる雰囲気を伝えるECサイトを目指しました。",
+      "模型製作の道具とデスク用品をそろえたセレクトショップとして、「この店で選べば間違いない」と感じてもらえる信頼感と、作業したくなる雰囲気を伝えるECサイトを目指しました。",
     tools: "Figma / Photoshop / HTML / CSS / JavaScript",
     range: [
       "企画［2日］",
@@ -97,7 +102,7 @@ const WORKS = [
     issues: [
       [
         "商品が多く、目的の道具を探しにくい",
-        "画材・工具・収納など商品の種類が幅広く、並べるだけではどこに何があるのか分かりにくい。",
+        "工具・塗料・デスク用品・ガジェットなど商品の種類が幅広く、並べるだけではどこに何があるのか分かりにくい。",
       ],
       [
         "道具だけを並べても魅力が伝わらない",
@@ -107,14 +112,14 @@ const WORKS = [
     approach: [
       [
         "検索とカテゴリで、すぐに商品へたどり着ける",
-        "ヘッダーに検索窓を大きく置き、「新着」「売れ筋」「おすすめ」などの入口をメニューに並べる。お気に入りとカートもいつでも押せる位置に置く。",
+        "ヘッダーに検索窓を置き、「模型製作用品」「塗装用品」「デスク用品」などのカテゴリをメニューに並べる。トップページの中ほどにも、写真付きのカテゴリ一覧を置く。",
       ],
       [
         "作業場の写真で「つくりたい」気持ちを高める",
-        "道具が並ぶ作業机を、ライトに照らされた写真で大きく見せる。読みもの・特集のページも用意し、道具を使う楽しさから商品につなげる。",
+        "道具が並ぶ作業机を、ライトに照らされた写真で大きく見せる。読みものや特集のコーナーも設け、道具を使う楽しさから商品につなげる。",
       ],
     ],
-    rule: "Color：ベース 濃紺・黒（70%）／メイン 白（20%）／アクセント 赤（10%）　Font：Noto Serif JP / ゴシック体",
+    rule: "Color：ベース 濃紺・黒（70%）／メイン 白（20%）／アクセント 赤（10%）　Font：Noto Serif JP",
     intent: [
       [
         "ライトに照らされた作業机で、ひと目で世界観を伝える",
@@ -122,19 +127,19 @@ const WORKS = [
       ],
       [
         "明朝体のキャッチコピーで、上質なセレクトショップらしさを出す",
-        "「趣味と創作を支える道具と空間」を明朝体で大きく配置しました。英字の小さなサブコピーも添えて、量販店とは違う、こだわりのあるお店だと伝わるようにしています。",
+        "「趣味と創作を支える道具と空間」を明朝体で配置し、「道具」と「空間」をひときわ大きくしてメリハリをつけました。英字の小さなサブコピーも添えて、量販店とは違う、こだわりのあるお店だと伝わるようにしています。",
       ],
       [
-        "ボタンだけを赤にして、商品を探す行動へつなげる",
-        "濃い色でまとめた画面の中で、「アイテムを探す」ボタンとロゴだけを赤にしました。目に留まりやすくし、迷わず商品一覧へ進めるようにしています。",
+        "赤は目立たせたいところだけに使い、商品を探す行動へつなげる",
+        "濃紺と白でまとめた画面の中で、赤は「アイテムを探す」ボタンやロゴ、ランキング1位の番号など、目立たせたいところに絞りました。ボタンが目に留まりやすく、迷わず商品一覧へ進めるようにしています。",
       ],
       [
         "よく使う機能をヘッダーにまとめる",
-        "検索・ログイン・お気に入り・カートをヘッダーの右側にまとめ、アイコンに文字を添えました。初めての人でも、どこで何ができるかすぐに分かるようにしています。",
+        "検索・ログイン・お気に入り・カートをヘッダーの右側にまとめ、パソコンではアイコンに文字を添えました。初めての人でも、どこで何ができるかすぐに分かるようにしています。",
       ],
       [
-        "スライドでおすすめの特集を切り替える",
-        "ファーストビューは3枚のスライドで切り替わるようにし、下に番号と線を表示しました。季節の特集や新商品など、伝えたい情報を順番に見せられるようにしています。",
+        "人気と新着の商品を、カテゴリで絞り込めるようにする",
+        "「人気のアイテム」と「新着商品」にカテゴリのタブを付け、押すとその場で商品が切り替わるようにしました。ページを移動しなくても、興味のある商品だけを見比べられるようにしています。",
       ],
     ],
     learned:
@@ -265,7 +270,7 @@ const WORKS = [
       ],
       [
         "作品は一覧で見せ、詳しい内容は別画面で読ませる",
-        "一覧では画像とタイトルだけを並べて見やすくし、クリックするとターゲット・目的・デザインの意図などが読めるようにしました。気になる作品だけを深く見てもらえる構成です。",
+        "一覧では代表作品を大きく見せ、ほかの作品は画像とタイトルを中心に見やすく並べました。クリックするとターゲット・目的・デザインの意図などを読むことができ、気になる作品だけを深く見てもらえる構成です。",
       ],
       [
         "趣味や経歴で人柄を伝える",
@@ -288,7 +293,7 @@ const WORKS = [
     title: "美容サロン 歳末キャンペーン\u200bバナー", // \u200b＝ここで改行してよい印
     img: "images/work-salon.jpg",
     fit: "contain",
-    target: "30代〜40代の女性。",
+    target: "30〜40代の女性。",
     purpose:
       "「今年最後のご褒美」というきっかけを作り、年内の来店予約を後押しする。",
     tools: "Photoshop",
@@ -371,7 +376,7 @@ const WORKS = [
     cat: "card",
     catLabel: "Business Card / 自主制作",
     title: "Webデザイナーの自己紹介名刺",
-    img: "images/work-card.jpg",
+    img: "images/work-card-public.jpg",
     fit: "cover",
     target: "採用担当者様",
     purpose:
@@ -433,14 +438,19 @@ const esc = (s = "") =>
 const grid = document.getElementById("worksGrid");
 grid.innerHTML = WORKS.map(
   (w, i) => `
-  <li class="works__card fade" data-cat="${w.cat}">
+  <li class="works__card${w.featured ? " works__card--featured" : ""} fade" data-cat="${w.cat}">
     <button class="works__btn" type="button" data-index="${i}">
       <div class="works__thumb${w.fit === "contain" ? " works__thumb--contain" : ""}">
         ${w.img ? `<img src="${w.img}" alt="${esc(w.title)}" loading="lazy">` : '<div class="works__noimg">Now Printing</div>'}
       </div>
-      <p class="works__cat">${esc(w.catLabel)}</p>
-      <h3 class="works__title">${esc(w.title)}</h3>
-      <p class="works__tools">${esc(w.tools)}</p>
+      <div class="works__body">
+        ${w.featured ? '<p class="works__label">代表作品</p>' : ""}
+        <p class="works__cat">${esc(w.catLabel)}</p>
+        <h3 class="works__title">${esc(w.title)}</h3>
+        ${w.featured ? `<p class="works__lead">${esc(w.purpose)}</p>` : ""}
+        <p class="works__tools">${esc(w.tools)}</p>
+        ${w.featured ? '<p class="works__more">詳しく見る</p>' : ""}
+      </div>
     </button>
   </li>`,
 ).join("");
@@ -530,7 +540,7 @@ function renderDetail(w) {
         )}</div>`
         : ""
     }
-    ${w.cat === "website" ? `<p class="detail__link">${w.url ? `<a class="btn" href="${w.url}" target="_blank" rel="noopener">サイトを見る</a>` : '<span class="detail__pending">サイト公開準備中</span>'}</p>` : ""}
+    ${w.url ? `<p class="detail__link"><a class="btn" href="${w.url}" target="_blank" rel="noopener">サイトを見る</a></p>` : ""}
   `;
 }
 
