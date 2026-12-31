@@ -345,7 +345,7 @@ const WORKS = [
     cat: "banner",
     catLabel: "Banner / 自主制作",
     title: "ハンバーガー店 夏季限定メニュー\u200bバナー",
-    img: "images/work-burger-v2.jpg",
+    img: "images/work-burger-v3.jpg",
     fit: "contain",
     target: "仕事終わりや週末に、少し贅沢な食事を楽しみたい20〜40代の男女。",
     purpose:
