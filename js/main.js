@@ -80,10 +80,10 @@ const WORKS = [
     cat: "website",
     catLabel: "Website / 自主制作",
     title: "創作ツールのECサイト「DOCK\u00a077」",
-    img: "images/work-dock77.webp",
+    img: "images/work-dock77-v2.webp",
     full: {
-      pc: "images/full/dock77-pc-v3.jpg",
-      sp: "images/full/dock77-sp-v3.jpg",
+      pc: "images/full/dock77-pc-v4.jpg",
+      sp: "images/full/dock77-sp-v4.jpg",
     },
     fit: "cover",
     target:
@@ -112,7 +112,7 @@ const WORKS = [
     approach: [
       [
         "検索とカテゴリで、すぐに商品へたどり着ける",
-        "ヘッダーに検索窓を置き、「模型製作用品」「塗装用品」「デスク用品」などのカテゴリをメニューに並べる。トップページの中ほどにも、写真付きのカテゴリ一覧を置く。",
+        "ヘッダーに検索窓を置き、「模型製作用品」「塗装用品」「デスク用品」などのカテゴリをメニューに並べる。ファーストビューのすぐ下にも、写真付きのカテゴリ一覧を置く。",
       ],
       [
         "作業場の写真で「つくりたい」気持ちを高める",
