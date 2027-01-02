@@ -98,6 +98,7 @@ const WORKS = [
       "コーディング［2日］",
     ],
     coding: "AIにコードを書いてもらい、その後、自分で修正して仕上げました。",
+    operation: "今後、Shopifyで運営する予定です。",
     goal: "欲しい道具を見つけやすくし、購入数を増やす",
     issues: [
       [
@@ -169,6 +170,7 @@ const WORKS = [
       "コーディング［2日］",
     ],
     coding: "AIにコードを書いてもらい、その後、自分で修正して仕上げました。",
+    operation: "今後、WordPressで運用する予定です。",
     goal: "読者に記事を続けて読んでもらい、また訪れたくなるブログにする",
     issues: [
       [
@@ -519,6 +521,7 @@ function renderDetail(w) {
       <div class="detail__row"><dt>使用ツール</dt><dd>${esc(w.tools)}</dd></div>
       ${w.range.length ? `<div class="detail__row"><dt>担当範囲</dt><dd><ul class="detail__range">${w.range.map((r) => `<li>${esc(r)}</li>`).join("")}</ul></dd></div>` : ""}
       ${w.coding ? `<div class="detail__row"><dt>コーディング</dt><dd>${esc(w.coding)}</dd></div>` : ""}
+      ${w.operation ? `<div class="detail__row"><dt>運用</dt><dd>${esc(w.operation)}</dd></div>` : ""}
       ${w.goal ? `<div class="detail__row"><dt>最終ゴール</dt><dd>${esc(w.goal)}</dd></div>` : ""}
       ${w.rule ? `<div class="detail__row"><dt>デザインルール</dt><dd>${esc(w.rule)}</dd></div>` : ""}
     </dl>
